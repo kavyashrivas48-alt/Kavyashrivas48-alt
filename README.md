@@ -1,16 +1,16 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Kavya Narayan Shrivas</h1>
 
-<!--
-**kavyashrivas48-alt/Kavyashrivas48-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">B.Tech Student | Aspiring Software Developer</h3>
 
-Here are some ideas to get you started:
+- 🎓 Currently pursuing B.Tech
+- 💻 Learning Python
+- 🌱 Exploring Programming and Software Development
+- 🎯 Working towards becoming a skilled developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Languages and Tools
+- Python
+- Git
+- GitHub
+
+### 📫 Connect with me
+- LinkedIn: Add your LinkedIn profile link here
